@@ -39,7 +39,7 @@ python -m venv .venv
 # macOS / Linux:  source .venv/bin/activate
 
 pip install \
-  git+https://github.com/aspose-cloud/aspose-storage-cloud-python-mcp.git@v1.0.5 \
+  git+https://github.com/aspose-cloud/aspose-storage-cloud-python-mcp.git@v1.0.6 \
   git+https://github.com/aspose-cloud/aspose-words-cloud-python-mcp.git@v2.0.1 \
   git+https://github.com/aspose-cloud/aspose-cells-cloud-python-mcp.git@v2.2.0 \
   git+https://github.com/aspose-cloud/aspose-slides-cloud-python-mcp.git@v1.0.3 \
