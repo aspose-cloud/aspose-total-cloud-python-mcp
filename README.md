@@ -44,7 +44,7 @@ pip install \
   git+https://github.com/aspose-cloud/aspose-cells-cloud-python-mcp.git@v2.2.1 \
   git+https://github.com/aspose-cloud/aspose-slides-cloud-python-mcp.git@v1.0.4 \
   git+https://github.com/aspose-cloud/aspose-pdf-cloud-python-mcp.git@v1.1.5 \
-  git+https://github.com/aspose-cloud/aspose-email-cloud-python-mcp.git
+  git+https://github.com/aspose-cloud/aspose-email-cloud-python-mcp.git@v1.4.1
 ```
 
 Install the first line plus only the products you want. The first package is the shared file-tool
